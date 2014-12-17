@@ -1,4 +1,4 @@
-# Welcome to the [grails-google-visualization plugin](http://grails.org/plugin/google-visualization) documentation wiki!
+# [grails-google-visualization plugin](http://grails.org/plugin/google-visualization) documentation wiki!
 -------
 ## Overview
 
