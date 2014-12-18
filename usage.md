@@ -15,7 +15,7 @@
  * *__columns__* (required) - List of column data types and names to be displayed in the visualization.
  * *__data__* (required) - List of data to be displayed for columns.
  - To express objects you use the Map notation inside an EL expression. Eg:
- ```
+ ```gsp
  legend="${[position: 'top', alignment: 'center']}"
  ```
  - If your data requires the usage of the [cell object](http://code.google.com/apis/visualization/documentation/reference.html#cell_object) you can import and populate the class org.grails.plugins.google.visualization.data.Cell.
