@@ -2,7 +2,7 @@
 -----
 ## Basic usage
 - The page you want to use the visualization in has to import the [Google visualization API JavaScript library](http://code.google.com/apis/visualization/documentation/using_overview.html#Including_the_Visualization_API_on_Your_Page). You can do so by using the taglib ```<gvisualization:apiImport/>``` or by importing it using the HTML script tag.
-```
+```javascript
 <script type="text/javascript" src="https://www.google.com/jsapi"></script>
 ```
 - All visualizations in the taglib use the namespace __*gvisualization*__.
