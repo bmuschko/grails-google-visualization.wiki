@@ -27,7 +27,7 @@ The variable name of the visualization JavaScript object by default is "**visual
 
 ###*Example:*
 
-```
+```gsp
 <%
 def employeeColumns = [['string', 'Name'], ['string', 'Salary'], ['boolean', 'Full Time Employee']]
 def employeeData = [['Mike', '$10,000', true], ['Jim', '$8,000', false], ['Alice', '$12,500', true],
@@ -52,7 +52,7 @@ However, using formatters makes the most sense for the Table visualization.
 
 A full set of examples can be found on this [GSP page](https://github.com/bmuschko/grails-google-visualization/blob/master/grails-app/views/formatter/index.gsp).The value you have to pass in is a list of classes implementing the ```org.grails.plugins.google.visualization.formatter.Formatter``` interface. The implementations you can apply are the following:
 
-```
+```groovy
 org.grails.plugins.google.visualization.formatter.PatternFormatter
 org.grails.plugins.google.visualization.formatter.NumberFormatter
 org.grails.plugins.google.visualization.formatter.DateFormatter
@@ -64,7 +64,7 @@ org.grails.plugins.google.visualization.formatter.ArrowFormatter
 
 *Example:*
 
-```
+```gsp
 <%@ page import="org.grails.plugins.google.visualization.formatter.BarFormatter" %>
 <%
 def departmentRevenueColumns = [['string', 'Department'], ['number', 'Revenues']]
