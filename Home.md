@@ -8,4 +8,5 @@ This plugin provides a taglib for the interactive charts of the [Google Visualiz
 * Supports the following visualizations: Annotated Time Line, Area Chart, Bar Chart, Bubble Chart, Candlestick Chart, Column Chart, Combo Chart, Gauge, Geo Chart Geo Map, Intensity Map, Line Chart, Map, Motion Chart, Organizational Chart, Pie Chart, Scatter Chart, Stepped Area Chart, Table Chart, Time Line Chart and Tree Map. See the [gallery](https://developers.google.com/chart/interactive/docs/gallery) for more information.
 * Implements redesigned charts (Area, Bar, Bubble, Candlestick, Column, Combo, Line, Pie, Scatter and Stepped Area Charts) from the previously known as "Core Chart package" as well as the deprecated versions.
 * Provides implementations for [table formatters](https://developers.google.com/chart/interactive/docs/gallery/table#Formatters) TableArrowFormat, TableBarFormat, TableColorFormat, TableDateFormat, TableNumberFormat and TablePatternFormat.
-* Visualization [event handling](https://developers.google.com/chart/interactive/docs/events). 
+* Visualization [Event Handling](https://developers.google.com/chart/interactive/docs/events). 
+* Provides support for [Data Tables Roles](https://developers.google.com/chart/interactive/docs/roles)
