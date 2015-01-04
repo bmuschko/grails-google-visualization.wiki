@@ -16,7 +16,7 @@ This plugin provides a taglib for the interactive charts of the [Google Visualiz
  - [GitHub](https://github.com/bmuschko/grails-google-visualization/issues)
  - [JIRA](http://jira.grails.org/browse/GPGOOGLEVISUALIZATIONAPI)
  - Send us an email
-- Continuos Integration:
+- Continuous Integration:
   - [Travis CI](https://travis-ci.org/bmuschko/grails-google-visualization)
 - Developers:
  - [Benjamin Muschko](mailto:benjamin.muschko@gmail.com)
