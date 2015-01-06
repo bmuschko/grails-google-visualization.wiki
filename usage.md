@@ -50,6 +50,9 @@ data="${employeeData}" select="selectHandler" />
 <div id="table"></div>
 ```
 
+###*Important note!!*
+Since the **Table visualization** has both a "page" config option and a "page" event, to use the latest the taglib attribute is called **"page-event"**.
+
 ## Formatters
 You can apply formatters to all visualizations using the "formatters" taglib attribute as the underlying implementation is a [google.visualization.DataTable](https://developers.google.com/chart/interactive/docs/reference?csw=1#DataTable).
 
