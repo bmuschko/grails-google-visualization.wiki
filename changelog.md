@@ -2,20 +2,21 @@
 -----
 - January 07, 2015 (version 1.0.1)
  - Added "title" config option to Calendar chart. Although it does not appear in the API documentation, the examples show that it is available.
+
 - January 04, 2015 (version 1.0)
  - Updates the configuration options to the current Google Charts API. Important! This might introduce some backward compatibility issues as some parameters have been removed, replaced or have changed type. Eg: tooltipText and tooltipTextStyle replaced by tooltip of type object, ... (This will be noted in the README.md file and the [changelog wiki page](https://github.com/bmuschko/grails-google-visualization/wiki/changelog))
  - Removed support for Image Charts as they are no longer part of the Google Charts API
  - Now the object type can be declared using the Map notation as the preferred option instead of using an Expando object declaration. It still can be used though to avoid backward compatibility issues. Eg:
-  ```gsp
-  legend="${[position: 'top', alignment: 'center']}"
-  ```
-  instead of:
-  ```gsp
-  legend="${new Expando(position: 'top', alignment: 'center')}"
-  ```
+    ```gsp
+    legend="${[position: 'top', alignment: 'center']}"
+    ```
+    instead of:
+    ```gsp
+    legend="${new Expando(position: 'top', alignment: 'center')}"
+    ```
  - Replaced scriptlets with EL expressions in javascript template.
  - Fixes issue [#15](https://github.com/bmuschko/grails-google-visualization/issues/15)
- - Other minor fixes and tasks...
+ - Other minor fixes and tasks
 
 - December 11, 2014 (version 0.7.2)
  - Fixes bug [#32](https://github.com/bmuschko/grails-google-visualization/issues/32): the "error" event handling should be declared before drawing the chart and not after.
