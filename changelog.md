@@ -20,8 +20,10 @@
 
 - December 11, 2014 (version 0.7.2)
  - Fixes bug [#32](https://github.com/bmuschko/grails-google-visualization/issues/32): the "error" event handling should be declared before drawing the chart and not after.
+
 - November 28, 2014 (version 0.7.1)
  - Fixes bugs [#28](https://github.com/bmuschko/grails-google-visualization/issues/28) and [#24](https://github.com/bmuschko/grails-google-visualization/issues/24): Grails 2.3+ XSS prevention mechanism was HTML encoding the javascript output of the taglib and therefore breaking it. There is also a reference in JIRA: [GPGOOGLEVISUALIZATIONAPI-14](https://jira.grails.org/browse/GPGOOGLEVISUALIZATIONAPI-14)
+
 - April 30, 2014 (version 0.7)
  - Fix ObjectRenderer to properly filter class and metaClass properties (see [pull request #23](https://github.com/bmuschko/grails-google-visualization/pull/23)).
  - Add support for Timeline and Calendar charts (see [pull request #22](https://github.com/bmuschko/grails-google-visualization/pull/22)).
