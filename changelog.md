@@ -1,5 +1,7 @@
 #Changelog
 -----
+- October 09, 2015 (version 2.0)
+ - Provides support for Grails 3.x
 - January 07, 2015 (version 1.0.1)
  - Added "title" config option to Calendar chart. Although it does not appear in the API documentation, the examples show that it is available.
 

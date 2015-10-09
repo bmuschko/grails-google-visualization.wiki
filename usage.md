@@ -1,8 +1,15 @@
 # How to use
 -----
 ## Installation
+
+### For Grails 3.x
 ```
-compile ":google-visualization:1.0"
+compile "org.grails.plugins:google-visualization:2.0"
+```
+
+### For Grails 2.x
+```
+compile ":google-visualization:1.0.1"
 ```
 
 ## Basic usage
