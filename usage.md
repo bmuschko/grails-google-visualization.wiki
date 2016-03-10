@@ -4,7 +4,7 @@
 
 ### For Grails 3.x
 ```
-compile "org.grails.plugins:google-visualization:2.0"
+compile "org.grails.plugins:grails-google-visualization:2.0"
 ```
 
 ### For Grails 2.x
